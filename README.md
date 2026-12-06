@@ -74,7 +74,3 @@ This dashboard helps transform airline data into meaningful business insights. I
 
 Project: Indian Airline Performance Dashboard  
 Technology: Microsoft Power BI
-
----
-
-*Note: The displayed On-Time Rate KPI (40.3%) and the flight status chart's on-time share (59%) appear inconsistent. Their calculation logic should be validated before drawing conclusions.*# Power-BI-project
